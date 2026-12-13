@@ -1,7 +1,8 @@
 # VA Appointment Companion: Automated SMS Calendar System (INET 3101 Capstone)
 
 A C-based calendar management application designed for Veterans Affairs (VA) healthcare scheduling, built to help veterans and individuals living with memory challenges automatically capture, organize, and track their medical appointments without manual data entry.
-
+---
+https://www.youtube.com/watch?v=z7y2qKREWvw&t=15s
 ---
 
 ## 1. Problem Statement
